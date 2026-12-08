@@ -22,3 +22,4 @@ IPCS Global Kannur provides digital marketing training opportunities for student
 Visit IPCS Global Kannur to explore digital marketing training:
 
 [Digital Marketing Course in Kannur – IPCS Global](https://ipcsglobal.com/digital-marketing-institute-in-kannur/)
+https://ipcsglobal.com/digital-marketing-institute-in-kannur/
